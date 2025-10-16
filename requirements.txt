@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+# コード品質ツール
+ruff
+mypy
+pytest
+black
